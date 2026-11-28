@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Картка улюбленця: фото, ім'я, порода і кнопка Edit -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp"
+    app:strokeWidth="0dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvEdit"
+            style="@style/Text.PetCare.Body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:drawablePadding="4dp"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:text="@string/edit"
+            android:textColor="@color/primary"
+            android:textSize="14sp"
+            app:drawableStartCompat="@drawable/ic_edit"
+            app:drawableTint="@color/primary" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="36dp"
+            android:paddingBottom="28dp">
+
+            <ImageView
+                android:id="@+id/ivPhoto"
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:contentDescription="@string/pet_photo"
+                tools:src="@drawable/img_pet_troy" />
+
+            <TextView
+                android:id="@+id/tvName"
+                style="@style/Text.PetCare.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/mulish_extrabold"
+                android:textSize="24sp"
+                tools:text="Troy" />
+
+            <TextView
+                android:id="@+id/tvBreed"
+                style="@style/Text.PetCare.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_gray"
+                tools:text="Toy terrier" />
+        </LinearLayout>
+    </FrameLayout>
+</com.google.android.material.card.MaterialCardView>

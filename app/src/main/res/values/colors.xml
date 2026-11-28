@@ -10,6 +10,7 @@
     <color name="background">#FDFCFE</color>
     <color name="background_lavender">#F8F8FD</color>
     <color name="divider">#E9E9F2</color>
+    <color name="button_light">#F0F0F8</color>
     <color name="dot_inactive">#E6E7F8</color>
     <color name="success">#21C16B</color>
     <!-- Фони фрагментів-заготовок нижньої навігації -->

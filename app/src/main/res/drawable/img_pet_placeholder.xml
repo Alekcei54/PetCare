@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Заглушка фото улюбленця: світлий круг із синьою лапою -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#ECEBF8" />
+            <size android:width="110dp" android:height="110dp" />
+        </shape>
+    </item>
+    <item
+        android:bottom="30dp"
+        android:drawable="@drawable/ic_paw_primary"
+        android:left="30dp"
+        android:right="30dp"
+        android:top="28dp" />
+</layer-list>

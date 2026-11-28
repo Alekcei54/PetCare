@@ -1,28 +1,89 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Фрагмент-заготовка Profile: власний колір фону, назва посередині і кнопка виходу -->
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<!-- Вкладка Profile: шапка з фото та ім'ям і меню профілю у RecyclerView -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/fragment_profile"
+    android:background="@color/background_lavender"
+    android:orientation="vertical"
     tools:context=".ui.main.profile.ProfileFragment">
 
-    <TextView
-        style="@style/Text.PetCare.Body"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:fontFamily="@font/mulish_bold"
-        android:text="@string/profile"
-        android:textSize="28sp" />
-
-    <com.google.android.material.button.MaterialButton
-        android:id="@+id/btnLogout"
-        style="@style/Widget.PetCare.Button"
+    <LinearLayout
+        android:id="@+id/header"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_gravity="bottom"
-        android:layout_margin="32dp"
-        android:text="@string/log_out" />
-</FrameLayout>
+        android:background="@drawable/bg_profile_header"
+        android:elevation="3dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingBottom="24dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp">
+
+            <TextView
+                style="@style/Text.PetCare.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="@font/mulish_bold"
+                android:text="@string/profile"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/tvEdit"
+                style="@style/Text.PetCare.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical|end"
+                android:layout_marginEnd="12dp"
+                android:drawablePadding="4dp"
+                android:gravity="center_vertical"
+                android:padding="8dp"
+                android:text="@string/edit"
+                android:textColor="@color/primary"
+                android:textSize="14sp"
+                app:drawableStartCompat="@drawable/ic_edit"
+                app:drawableTint="@color/primary" />
+        </FrameLayout>
+
+        <ImageView
+            android:id="@+id/ivAvatar"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_marginTop="4dp"
+            android:contentDescription="@string/avatar"
+            android:src="@drawable/img_avatar_maria" />
+
+        <TextView
+            android:id="@+id/tvName"
+            style="@style/Text.PetCare.Body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/mulish_extrabold"
+            android:textSize="24sp"
+            tools:text="Maria Martinez" />
+
+        <TextView
+            android:id="@+id/tvCity"
+            style="@style/Text.PetCare.Body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/user_city"
+            android:textColor="@color/text_gray"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvMenu"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingTop="16dp"
+        tools:itemCount="6"
+        tools:listitem="@layout/item_profile_menu" />
+</LinearLayout>
