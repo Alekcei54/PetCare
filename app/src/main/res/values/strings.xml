@@ -45,8 +45,24 @@
     <string name="next">Next</string>
     <string name="get_started">Get started</string>
 
-    <!-- Main -->
+    <!-- Main: нижня навігація і фрагменти -->
     <string name="home_title_start">"What are you\nlooking for, "</string>
     <string name="home_title_name">%1$s?</string>
     <string name="log_out">Log out</string>
+    <string name="search">Search</string>
+    <string name="appointments">Appointments</string>
+    <string name="explore">Explore</string>
+    <string name="profile">Profile</string>
+    <string name="service_coming_soon">%1$s: coming soon</string>
+
+    <!-- Послуги на головному екрані -->
+    <string name="service_veterinary">Veterinary</string>
+    <string name="service_grooming">Grooming</string>
+    <string name="service_boarding">Pet boarding</string>
+    <string name="service_adoption">Adoption</string>
+    <string name="service_walking">Dog walking</string>
+    <string name="service_training">Training</string>
+    <string name="service_taxi">Pet taxi</string>
+    <string name="service_date">Pet date</string>
+    <string name="service_other">Other</string>
 </resources>

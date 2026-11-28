@@ -80,6 +80,13 @@
         <item name="android:textSize">13sp</item>
     </style>
 
+    <!-- Підпис вкладки нижньої навігації -->
+    <style name="Text.PetCare.NavLabel" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/mulish_semibold</item>
+        <item name="fontFamily">@font/mulish_semibold</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+
     <!-- Кругла кнопка соцмережі (Facebook, Google) -->
     <style name="Widget.PetCare.SocialButton" parent="">
         <item name="android:layout_width">56dp</item>

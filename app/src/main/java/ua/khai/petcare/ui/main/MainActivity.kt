@@ -5,16 +5,14 @@ import android.os.Bundle
 import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.content.ContextCompat
-import ua.khai.petcare.R
-import ua.khai.petcare.data.UserPreferences
+import androidx.navigation.fragment.NavHostFragment
+import androidx.navigation.ui.setupWithNavController
 import ua.khai.petcare.databinding.ActivityMainBinding
-import ua.khai.petcare.ui.auth.WelcomeActivity
-import ua.khai.petcare.ui.common.accentText
-import ua.khai.petcare.ui.common.applySystemBarsPadding
-import ua.khai.petcare.ui.common.openAsNewTask
 
-/** Головний екран: вітання на ім'я користувача з облікового запису. */
+/**
+ * Головний екран з нижньою панеллю навігації. Перемикання фрагментів
+ * виконує Navigation Component: NavHostFragment + nav_graph.xml.
+ */
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
@@ -27,19 +25,9 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
-        binding.root.applySystemBarsPadding()
 
-        val prefs = UserPreferences(this)
-        val firstName = prefs.getUser()?.fullName?.substringBefore(' ').orEmpty()
-        binding.tvTitle.text = accentText(
-            getString(R.string.home_title_start),
-            getString(R.string.home_title_name, firstName),
-            ContextCompat.getColor(this, R.color.accent_yellow)
-        )
-
-        binding.btnLogout.setOnClickListener {
-            prefs.logout()
-            openAsNewTask(WelcomeActivity::class.java)
-        }
+        // NavController знає граф фрагментів; BottomNavigationView перемикає їх за id пунктів меню
+        val navHost = supportFragmentManager.findFragmentById(binding.navHost.id) as NavHostFragment
+        binding.bottomNav.setupWithNavController(navHost.navController)
     }
 }

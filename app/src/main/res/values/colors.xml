@@ -12,6 +12,10 @@
     <color name="divider">#E9E9F2</color>
     <color name="dot_inactive">#E6E7F8</color>
     <color name="success">#21C16B</color>
+    <!-- Фони фрагментів-заготовок нижньої навігації -->
+    <color name="fragment_appointments">#FFEBD6</color>
+    <color name="fragment_explore">#DDF3E6</color>
+    <color name="fragment_profile">#FBE3EC</color>
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
 </resources>
