@@ -1,0 +1,8 @@
+<resources>
+    <!-- Android 12+ сам показує системну заставку: робимо її в кольорах застосунку -->
+    <style name="Theme.PetCare.Splash">
+        <item name="android:windowBackground">@drawable/bg_gradient</item>
+        <item name="android:windowSplashScreenBackground">@color/primary</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>
