@@ -18,6 +18,11 @@ class UserPreferences(context: Context) {
         get() = prefs.getBoolean(KEY_LOGGED_IN, false)
         set(value) = prefs.edit { putBoolean(KEY_LOGGED_IN, value) }
 
+    /** Чи переглянув користувач Onboarding (показується лише один раз). */
+    var isOnboardingSeen: Boolean
+        get() = prefs.getBoolean(KEY_ONBOARDING_SEEN, false)
+        set(value) = prefs.edit { putBoolean(KEY_ONBOARDING_SEEN, value) }
+
     /** Зберігає новий обліковий запис (попередній, якщо був, замінюється). */
     fun saveUser(fullName: String, email: String, password: String) {
         prefs.edit {
@@ -58,5 +63,6 @@ class UserPreferences(context: Context) {
         const val KEY_EMAIL = "email"
         const val KEY_PASSWORD_HASH = "password_hash"
         const val KEY_LOGGED_IN = "logged_in"
+        const val KEY_ONBOARDING_SEEN = "onboarding_seen"
     }
 }

@@ -15,11 +15,12 @@ import ua.khai.petcare.data.UserPreferences
 import ua.khai.petcare.databinding.ActivitySplashBinding
 import ua.khai.petcare.ui.auth.WelcomeActivity
 import ua.khai.petcare.ui.main.MainActivity
+import ua.khai.petcare.ui.onboarding.OnboardingActivity
 
 /**
  * Splash Screen: показується при кожному запуску протягом 1 секунди.
  * Лапи з'являються по черзі, після цього авторизований користувач
- * потрапляє на головний екран, інший - на Welcome.
+ * потрапляє на головний екран, новий - на Onboarding, інший - на Welcome.
  */
 @SuppressLint("CustomSplashScreen")
 class SplashActivity : AppCompatActivity() {
@@ -59,8 +60,12 @@ class SplashActivity : AppCompatActivity() {
     }
 
     private fun openNextScreen() {
-        val loggedIn = UserPreferences(this).isLoggedIn
-        val target = if (loggedIn) MainActivity::class.java else WelcomeActivity::class.java
+        val prefs = UserPreferences(this)
+        val target = when {
+            prefs.isLoggedIn -> MainActivity::class.java
+            !prefs.isOnboardingSeen -> OnboardingActivity::class.java
+            else -> WelcomeActivity::class.java
+        }
         startActivity(Intent(this, target))
         finish()
     }

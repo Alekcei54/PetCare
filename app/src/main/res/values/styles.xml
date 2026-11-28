@@ -66,14 +66,12 @@
     <!-- Великий заголовок екрана -->
     <style name="Text.PetCare.H1" parent="">
         <item name="android:fontFamily">@font/mulish_extrabold</item>
-        <item name="fontFamily">@font/mulish_extrabold</item>
         <item name="android:textSize">36sp</item>
         <item name="android:textColor">@color/white</item>
     </style>
 
     <style name="Text.PetCare.Body" parent="">
         <item name="android:fontFamily">@font/mulish_regular</item>
-        <item name="fontFamily">@font/mulish_regular</item>
         <item name="android:textSize">16sp</item>
         <item name="android:textColor">@color/text_dark</item>
     </style>

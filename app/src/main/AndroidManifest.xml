@@ -22,6 +22,9 @@
         </activity>
 
         <activity
+            android:name=".ui.onboarding.OnboardingActivity"
+            android:screenOrientation="portrait" />
+        <activity
             android:name=".ui.auth.WelcomeActivity"
             android:screenOrientation="portrait" />
         <activity
