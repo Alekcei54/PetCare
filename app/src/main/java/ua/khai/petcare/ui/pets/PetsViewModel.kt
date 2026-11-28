@@ -14,8 +14,6 @@ class PetsViewModel(private val repository: PetsRepository) : ViewModel() {
 
     val pets: StateFlow<List<Pet>> = repository.pets
 
-    fun addAnotherPet() = repository.addSamplePet()
-
     companion object {
         val Factory = viewModelFactory {
             initializer {

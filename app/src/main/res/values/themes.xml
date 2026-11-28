@@ -8,6 +8,14 @@
         <item name="android:windowBackground">@color/background</item>
         <item name="android:fontFamily">@font/mulish</item>
         <item name="android:textColor">@color/text_dark</item>
+        <item name="android:datePickerDialogTheme">@style/ThemeOverlay.PetCare.DatePicker</item>
+    </style>
+
+    <!-- Діалог вибору дати в основному синьому кольорі -->
+    <style name="ThemeOverlay.PetCare.DatePicker" parent="ThemeOverlay.Material3.Dialog">
+        <item name="colorAccent">@color/primary</item>
+        <item name="android:colorAccent">@color/primary</item>
+        <item name="colorPrimary">@color/primary</item>
     </style>
 
     <!-- Тема Splash Screen: градієнт як фон вікна, щоб не було білого спалаху -->

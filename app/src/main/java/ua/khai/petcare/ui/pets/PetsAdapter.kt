@@ -27,7 +27,11 @@ class PetsAdapter(
     override fun onBindViewHolder(holder: PetViewHolder, position: Int) {
         val pet = getItem(position)
         with(holder.binding) {
-            ivPhoto.setImageResource(pet.photo ?: R.drawable.img_pet_placeholder)
+            when {
+                pet.photoRes != null -> ivPhoto.setImageResource(pet.photoRes)
+                pet.photoPath != null -> ivPhoto.setImageURI(android.net.Uri.fromFile(java.io.File(pet.photoPath)))
+                else -> ivPhoto.setImageResource(R.drawable.img_pet_placeholder)
+            }
             tvName.text = pet.name
             tvBreed.text = pet.breed
             tvEdit.setOnClickListener { onEdit(pet) }

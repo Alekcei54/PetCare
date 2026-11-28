@@ -73,6 +73,49 @@
     <string name="add_pet">Add pet</string>
     <string name="pet_photo">Pet photo</string>
 
+    <!-- Add pet detail -->
+    <string name="add_pet_title">Add pet detail</string>
+    <string name="save">Save</string>
+    <string name="general_information">General information</string>
+    <string name="pet_name">Pet\'s name</string>
+    <string name="species">Species of your pet</string>
+    <string name="breed">Breed</string>
+    <string name="size_optional">Size (optional)</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="date_of_birth">Date of birth</string>
+    <string name="additional_information">Additional Information</string>
+    <string name="neutered">Neutered</string>
+    <string name="vaccinated">Vaccinated</string>
+    <string name="friendly_dogs">Friendly with dogs</string>
+    <string name="friendly_cats">Friendly with cats</string>
+    <string name="friendly_kids_under_10">Friendly with kids &lt;10 year</string>
+    <string name="friendly_kids_over_10">Friendly with kids &gt;10 year</string>
+    <string name="microchipped">Microchipped</string>
+    <string name="purebred">Purebred</string>
+    <string name="nursery_name">Pet\'s nursery name (optional)</string>
+    <string name="reminders">Reminders</string>
+    <string name="reminders_text">Add vaccines, haircuts, pills, estrus, etc. and you will receive notifications for the next event.</string>
+    <string name="add_event">Add event</string>
+    <string name="measles_vaccine">Measles vaccine</string>
+    <string name="rabies_vaccine">Rabies vaccine</string>
+    <string name="vaccine_date">30.08.2018</string>
+    <string name="change_photo">Change photo</string>
+    <string name="error_pet_name">Enter pet\'s name</string>
+    <string name="confirm_pet_data">Are you sure all data is correct?</string>
+    <string name="yes">Yes</string>
+    <string name="check_again">Check again</string>
+    <string name="pet_added">%1$s added</string>
+
+    <!-- Нагадування -->
+    <string name="channel_reminders">Pet reminders</string>
+    <string name="channel_reminders_description">Monthly reminder to add your pet details</string>
+    <string name="reminder_title">Add your pet details</string>
+    <string name="reminder_text">We still don\'t have any information about your lover. Maybe it\'s time to fix this?</string>
+    <string name="reminder_lets_do_it">Let\'s do it</string>
+    <string name="reminder_maybe_later">Maybe later</string>
+
     <!-- Послуги на головному екрані -->
     <string name="service_veterinary">Veterinary</string>
     <string name="service_grooming">Grooming</string>

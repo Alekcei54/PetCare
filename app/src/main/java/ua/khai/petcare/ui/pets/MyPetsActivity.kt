@@ -1,5 +1,6 @@
 package ua.khai.petcare.ui.pets
 
+import android.content.Intent
 import android.graphics.Color
 import android.os.Bundle
 import android.widget.Toast
@@ -51,7 +52,12 @@ class MyPetsActivity : AppCompatActivity() {
         }
 
         binding.btnBack.setOnClickListener { finish() }
-        binding.btnAdd.setOnClickListener { viewModel.addAnotherPet() }
-        binding.btnAddAnother.setOnClickListener { viewModel.addAnotherPet() }
+        // Нова тварина додається на окремому екрані Add pet detail
+        binding.btnAdd.setOnClickListener { openAddPet() }
+        binding.btnAddAnother.setOnClickListener { openAddPet() }
+    }
+
+    private fun openAddPet() {
+        startActivity(Intent(this, AddPetActivity::class.java))
     }
 }
