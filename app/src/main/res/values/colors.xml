@@ -8,6 +8,9 @@
     <color name="text_dark">#070821</color>
     <color name="text_gray">#BBC3CE</color>
     <color name="background">#FDFCFE</color>
+    <color name="background_lavender">#F9F8FD</color>
+    <color name="divider">#E9E9F2</color>
+    <color name="success">#21C16B</color>
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
 </resources>

@@ -1,3 +1,42 @@
 <resources>
     <string name="app_name">Pet Care</string>
+    <string name="coming_soon">Coming soon</string>
+    <string name="back">Back</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title_start">"Welcome\nto "</string>
+    <string name="welcome_title_accent">Pet Care</string>
+    <string name="continue_with_facebook">Continue with <b>Facebook</b></string>
+    <string name="continue_with_google">Continue with <b>Google</b></string>
+    <string name="register_with_email">Register with Email</string>
+    <string name="already_have_account">"Already have an account? "</string>
+    <string name="sign_in_link">Sign In</string>
+
+    <!-- Registration -->
+    <string name="registration_title">Registration</string>
+    <string name="full_name">Full name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="agree_with">"I agree with "</string>
+    <string name="the_rules">the rules</string>
+    <string name="no_newsletter">I do not want to receive newsletter</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="or_continue_with">or continue with</string>
+    <string name="facebook">Facebook</string>
+    <string name="google">Google</string>
+    <string name="error_incorrect_fields">Some fields has incorrect data</string>
+    <string name="account_created">Account created</string>
+
+    <!-- Sign In -->
+    <string name="sign_in_title">Sign In</string>
+    <string name="forgot_password">Do not remember the password?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="no_account">"Don\'t have account yet? "</string>
+    <string name="registration_link">Registration</string>
+    <string name="error_credentials">Email or password incorrect</string>
+
+    <!-- Main -->
+    <string name="home_title_start">"What are you\nlooking for, "</string>
+    <string name="home_title_name">%1$s?</string>
+    <string name="log_out">Log out</string>
 </resources>
