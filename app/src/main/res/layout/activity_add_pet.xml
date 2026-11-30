@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Add pet detail: форма з усією інформацією про улюбленця -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".ui.pets.AddPetActivity">
+
+    <!-- Панель: назад, заголовок, Save -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/back"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/primary" />
+
+        <TextView
+            style="@style/Text.PetCare.Body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/mulish_bold"
+            android:text="@string/add_pet_title"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/tvSave"
+            style="@style/Text.PetCare.Body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|end"
+            android:layout_marginEnd="12dp"
+            android:padding="8dp"
+            android:text="@string/save"
+            android:textColor="@color/primary"
+            android:textSize="14sp" />
+    </FrameLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingBottom="24dp">
+
+            <!-- Фото з кнопкою "+" (вибір фото з галереї) -->
+            <FrameLayout
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="20dp">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/ivPhoto"
+                    android:layout_width="112dp"
+                    android:layout_height="112dp"
+                    android:layout_gravity="bottom|start"
+                    android:contentDescription="@string/pet_photo"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_pet_placeholder"
+                    app:shapeAppearanceOverlay="@style/ShapeAppearance.PetCare.Circle" />
+
+                <ImageButton
+                    android:id="@+id/btnPhoto"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="top|end"
+                    android:background="@drawable/bg_badge"
+                    android:contentDescription="@string/change_photo"
+                    android:padding="4dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_add"
+                    app:tint="@color/white" />
+            </FrameLayout>
+
+            <TextView
+                style="@style/Text.PetCare.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/general_information" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilName"
+                style="@style/Widget.PetCare.TextInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/pet_name">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etName"
+                    style="@style/Widget.PetCare.EditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textPersonName|textCapWords" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilSpecies"
+                style="@style/Widget.PetCare.Dropdown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/species">
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/etSpecies"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/mulish_regular"
+                    android:inputType="none"
+                    android:textColor="@color/text_dark"
+                    android:textSize="16sp"
+                    app:simpleItems="@array/species" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilBreed"
+                style="@style/Widget.PetCare.TextInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/breed">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etBreed"
+                    style="@style/Widget.PetCare.EditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textCapWords" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilSize"
+                style="@style/Widget.PetCare.Dropdown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/size_optional">
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/etSize"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/mulish_regular"
+                    android:inputType="none"
+                    android:textColor="@color/text_dark"
+                    android:textSize="16sp"
+                    app:simpleItems="@array/pet_sizes" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                style="@style/Text.PetCare.Small"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                android:text="@string/gender"
+                android:textColor="@color/text_gray" />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/toggleGender"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:checkedButton="@id/btnMale"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMale"
+                    style="@style/Widget.PetCare.ToggleButton"
+                    android:text="@string/male"
+                    app:icon="@drawable/ic_male" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnFemale"
+                    style="@style/Widget.PetCare.ToggleButton"
+                    android:text="@string/female"
+                    app:icon="@drawable/ic_female" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilBirth"
+                style="@style/Widget.PetCare.TextInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/date_of_birth"
+                android:layout_marginTop="12dp"
+                app:endIconDrawable="@drawable/ic_chevron_right"
+                app:endIconMode="custom">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etBirth"
+                    style="@style/Widget.PetCare.EditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none"
+                    android:focusable="false" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                style="@style/Text.PetCare.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/additional_information" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swNeutered"
+                style="@style/Widget.PetCare.Switch"
+                android:text="@string/neutered" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swVaccinated"
+                style="@style/Widget.PetCare.Switch"
+                android:text="@string/vaccinated" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swFriendlyDogs"
+                style="@style/Widget.PetCare.Switch"
+                android:text="@string/friendly_dogs" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swFriendlyCats"
+                style="@style/Widget.PetCare.Switch"
+                android:text="@string/friendly_cats" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swKidsUnder10"
+                style="@style/Widget.PetCare.Switch"
+                android:text="@string/friendly_kids_under_10" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swKidsOver10"
+                style="@style/Widget.PetCare.Switch"
+                android:text="@string/friendly_kids_over_10" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swMicrochipped"
+                style="@style/Widget.PetCare.Switch"
+                android:text="@string/microchipped" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swPurebred"
+                style="@style/Widget.PetCare.Switch"
+                android:text="@string/purebred" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilNursery"
+                style="@style/Widget.PetCare.TextInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/nursery_name">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etNursery"
+                    style="@style/Widget.PetCare.EditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textCapWords" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                style="@style/Text.PetCare.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reminders" />
+
+            <TextView
+                style="@style/Text.PetCare.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingMultiplier="1.2"
+                android:text="@string/reminders_text" />
+
+            <!-- Нагадування про події (поки що статичні картки) -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:clipToPadding="false"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="2dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardAddEvent"
+                    android:layout_width="110dp"
+                    android:layout_height="130dp"
+                    android:layout_marginEnd="12dp"
+                    android:layout_marginVertical="6dp"
+                    app:cardBackgroundColor="@color/button_light"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="2dp"
+                    app:strokeWidth="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <ImageView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_add_event" />
+
+                        <TextView
+                            style="@style/Text.PetCare.Small"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:fontFamily="@font/mulish_semibold"
+                            android:gravity="center"
+                            android:text="@string/add_event" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardMeasles"
+                    android:layout_width="110dp"
+                    android:layout_height="130dp"
+                    android:layout_marginEnd="12dp"
+                    android:layout_marginVertical="6dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="2dp"
+                    app:strokeWidth="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <ImageView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_vaccine" />
+
+                        <TextView
+                            style="@style/Text.PetCare.Small"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:fontFamily="@font/mulish_semibold"
+                            android:gravity="center"
+                            android:text="@string/measles_vaccine" />
+
+                        <TextView
+                            style="@style/Text.PetCare.Small"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/vaccine_date"
+                            android:textColor="@color/text_gray"
+                            android:textSize="11sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardRabies"
+                    android:layout_width="110dp"
+                    android:layout_height="130dp"
+                    android:layout_marginEnd="12dp"
+                    android:layout_marginVertical="6dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="2dp"
+                    app:strokeWidth="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <ImageView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_vaccine" />
+
+                        <TextView
+                            style="@style/Text.PetCare.Small"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:fontFamily="@font/mulish_semibold"
+                            android:gravity="center"
+                            android:text="@string/rabies_vaccine" />
+
+                        <TextView
+                            style="@style/Text.PetCare.Small"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/vaccine_date"
+                            android:textColor="@color/text_gray"
+                            android:textSize="11sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSave"
+                style="@style/Widget.PetCare.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/save" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

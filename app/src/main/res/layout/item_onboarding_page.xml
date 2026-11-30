@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Один слайд Onboarding: ілюстрація, заголовок і текст -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingBottom="28dp">
+
+    <ImageView
+        android:id="@+id/ivImage"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:importantForAccessibility="no"
+        android:scaleType="fitCenter"
+        tools:src="@drawable/img_onboarding_1" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        style="@style/Text.PetCare.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/mulish_bold"
+        android:textSize="22sp"
+        tools:text="Welcome to Pet Care" />
+
+    <TextView
+        android:id="@+id/tvText"
+        style="@style/Text.PetCare.Body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="48dp"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.2"
+        android:minLines="2"
+        tools:text="All types of services for your pet in one place, instantly searchable." />
+</LinearLayout>

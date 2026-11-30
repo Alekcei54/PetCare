@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Біла шапка профілю із заокругленими нижніми кутами -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/white" />
+    <corners android:bottomLeftRadius="30dp" android:bottomRightRadius="30dp" />
+</shape>

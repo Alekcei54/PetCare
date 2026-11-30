@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основна кнопка: синя, з повністю заокругленими кутами -->
+    <style name="Widget.PetCare.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="backgroundTint">@color/button_primary_bg</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:fontFamily">@font/mulish_bold</item>
+        <item name="fontFamily">@font/mulish_bold</item>
+    </style>
+
+    <!-- Біла кнопка на градієнті (Continue with Facebook / Google) -->
+    <style name="Widget.PetCare.Button.White">
+        <item name="backgroundTint">@color/button_white_bg</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:fontFamily">@font/mulish_regular</item>
+        <item name="fontFamily">@font/mulish_regular</item>
+        <item name="iconTint">@null</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">12dp</item>
+        <item name="iconSize">22dp</item>
+    </style>
+
+    <!-- Прозора кнопка з білою рамкою (Register with Email) -->
+    <style name="Widget.PetCare.Button.OutlinedWhite" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="strokeColor">@color/white</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:fontFamily">@font/mulish_bold</item>
+        <item name="fontFamily">@font/mulish_bold</item>
+    </style>
+
+    <!-- Поле вводу: підпис над текстом і лінія знизу, як у дизайні -->
+    <style name="Widget.PetCare.TextInputLayout" parent="Widget.Material3.TextInputLayout.FilledBox">
+        <item name="boxBackgroundColor">@color/white</item>
+        <item name="boxStrokeColor">@color/text_input_stroke</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">@color/primary</item>
+        <item name="android:textColorHint">@color/text_gray</item>
+        <item name="endIconTint">@color/text_gray</item>
+        <item name="android:layout_marginTop">4dp</item>
+    </style>
+
+    <!-- Поле з випадаючим списком (Species, Size) у тому ж вигляді -->
+    <style name="Widget.PetCare.Dropdown" parent="Widget.Material3.TextInputLayout.FilledBox.ExposedDropdownMenu">
+        <item name="boxBackgroundColor">@color/white</item>
+        <item name="boxStrokeColor">@color/text_input_stroke</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">@color/primary</item>
+        <item name="android:textColorHint">@color/text_gray</item>
+        <item name="endIconTint">@color/text_gray</item>
+        <item name="android:layout_marginTop">4dp</item>
+    </style>
+
+    <style name="Widget.PetCare.EditText" parent="Widget.Material3.TextInputEditText.FilledBox">
+        <item name="android:fontFamily">@font/mulish_regular</item>
+        <item name="fontFamily">@font/mulish_regular</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:paddingStart">16dp</item>
+    </style>
+
+    <!-- Великий заголовок екрана -->
+    <style name="Text.PetCare.H1" parent="">
+        <item name="android:fontFamily">@font/mulish_extrabold</item>
+        <item name="android:textSize">36sp</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Text.PetCare.Body" parent="">
+        <item name="android:fontFamily">@font/mulish_regular</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_dark</item>
+    </style>
+
+    <style name="Text.PetCare.Small" parent="Text.PetCare.Body">
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Підпис вкладки нижньої навігації -->
+    <style name="Text.PetCare.NavLabel" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/mulish_semibold</item>
+        <item name="fontFamily">@font/mulish_semibold</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+
+    <!-- Заголовок розділу форми (General information, Reminders ...) -->
+    <style name="Text.PetCare.Section" parent="Text.PetCare.Body">
+        <item name="android:fontFamily">@font/mulish_bold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:layout_marginTop">24dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+    </style>
+
+    <!-- Перемикач з підписом зліва (Neutered, Vaccinated ...) -->
+    <style name="Widget.PetCare.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:fontFamily">@font/mulish_regular</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_dark</item>
+    </style>
+
+    <!-- Кнопка вибору статі в MaterialButtonToggleGroup -->
+    <style name="Widget.PetCare.ToggleButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="backgroundTint">@color/toggle_bg</item>
+        <item name="android:textColor">@color/toggle_content</item>
+        <item name="iconTint">@color/toggle_content</item>
+        <item name="iconGravity">textStart</item>
+        <item name="strokeColor">@color/divider</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/mulish_bold</item>
+        <item name="fontFamily">@font/mulish_bold</item>
+    </style>
+
+    <!-- Круглі фото (ShapeableImageView) -->
+    <style name="ShapeAppearance.PetCare.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Кругла кнопка соцмережі (Facebook, Google) -->
+    <style name="Widget.PetCare.SocialButton" parent="">
+        <item name="android:layout_width">56dp</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+</resources>
