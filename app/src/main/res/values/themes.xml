@@ -1,0 +1,18 @@
+<resources>
+    <!-- Базова тема застосунку: Material 3 без ActionBar, шрифт Mulish -->
+    <style name="Theme.PetCare" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_orange</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:fontFamily">@font/mulish</item>
+        <item name="fontFamily">@font/mulish</item>
+        <item name="android:textColor">@color/text_dark</item>
+    </style>
+
+    <!-- Тема Splash Screen: градієнт як фон вікна, щоб не було білого спалаху -->
+    <style name="Theme.PetCare.Splash">
+        <item name="android:windowBackground">@drawable/bg_gradient</item>
+    </style>
+</resources>
