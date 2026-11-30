@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Палітра з UI Kit дизайну «Pet Care» -->
+    <color name="primary">#4552CB</color>
+    <color name="primary_light">#4596EA</color>
+    <color name="accent_yellow">#FFCF6F</color>
+    <color name="accent_orange">#F1A852</color>
+    <color name="text_dark">#070821</color>
+    <color name="text_gray">#BBC3CE</color>
+    <color name="background">#FDFCFE</color>
+    <color name="background_lavender">#F8F8FD</color>
+    <color name="divider">#E9E9F2</color>
+    <color name="dot_inactive">#E6E7F8</color>
+    <color name="success">#21C16B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
